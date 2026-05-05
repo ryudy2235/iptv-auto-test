@@ -1,0 +1,12 @@
+# === 핵심 ===
+pytest>=7.0
+pytest-html>=4.0
+allure-pytest>=2.13
+PyYAML>=6.0
+
+# === 향후 확장 시 추가 ===
+# opencv-python>=4.8        # 캡처보드 영상 처리
+# scikit-image>=0.21        # SSIM 이미지 비교
+# easyocr>=1.7              # OCR 텍스트 인식
+# openpyxl>=3.1             # Excel 리포트
+# Jinja2>=3.1               # HTML 리포트 템플릿
